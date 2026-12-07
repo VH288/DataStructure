@@ -23,6 +23,8 @@ Materi ini dimulai dari cara mengukur pertumbuhan biaya program, lalu berlanjut 
 
 Asisten perlu akses ke file atau salinan soal, kode jawaban, dan output tes. Contoh permintaan:
 
+Skill proyek [`cek-jawaban`](.agents/skills/cek-jawaban/SKILL.md) membantu memeriksa jawaban berdasarkan soal, teori unit, dan tes. Minta asisten menggunakan `cek-jawaban` untuk latihan yang dipilih; secara default asisten memberi petunjuk, bukan solusi lengkap.
+
 > Baca `level-1/unit-01-big-o/latihan/01-jumlah-linear/README.md` dan `level-1/unit-01-big-o/latihan/01-jumlah-linear/jawaban.go`, lalu gunakan hasil tes yang saya kirim. Ulas kebenaran, kasus tepi, kompleksitas waktu dan ruang, serta apakah kode saya idiomatis dalam Go. Beri petunjuk dulu; jangan bocorkan solusi kecuali saya minta.
 
 ## Peta belajar
