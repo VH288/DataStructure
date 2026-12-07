@@ -62,6 +62,6 @@ Asisten perlu akses ke file atau salinan soal, kode jawaban, dan output tes. Con
 | 19 | U02 — [Greedy Algorithm](level-3/unit-02-greedy/README.md) | Tersedia |
 | 20 | U03 — [Backtracking](level-3/unit-03-backtracking/README.md) | Tersedia |
 | 21 | U04 — [Topological Sort](level-3/unit-04-topological-sort/README.md) | Tersedia |
-| 22 | U05 — Dijkstra's Algorithm | Direncanakan |
-| 23 | U06 — Trie | Direncanakan |
-| 24 | U07 — Union Find | Direncanakan |
+| 22 | U05 — [Dijkstra's Algorithm](level-3/unit-05-dijkstra/README.md) | Tersedia |
+| 23 | U06 — [Trie](level-3/unit-06-trie/README.md) | Tersedia |
+| 24 | U07 — [Union Find](level-3/unit-07-union-find/README.md) | Tersedia |
